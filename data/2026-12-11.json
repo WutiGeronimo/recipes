@@ -1,0 +1,86 @@
+{
+  "title": "Spaghetti with courgette, white wine, no meat",
+  "base": "pasta",
+  "recipe": "Fry the courgette (cubed) and the mushrooms (sliced) in butter. When nicely brownish, add wine. Then cherry tomatoes (cut in half) and toward the end the fresh spinach. Boil the spaghetti in the meantime, and add a bit of the spaghetti water to the frying pan - maybe after the wine I guess. When both are done, add the spaghetti to the fried stuff and like mix or stir. Oh and pepper and salt where appropriate.",
+  "recipe_url": "",
+  "ingredients": [
+    {
+      "name": "Spaghetti",
+      "name_nl": "Spaghetti",
+      "quantity": "200 gram",
+      "notes": "",
+      "group": "base"
+    },
+    {
+      "name": "Mushrooms",
+      "name_nl": "Champignons",
+      "quantity": "250 gram",
+      "notes": "",
+      "group": "vegetables"
+    },
+    {
+      "name": "Courgette",
+      "name_nl": "Courgette",
+      "quantity": "1",
+      "notes": "",
+      "group": "vegetables"
+    },
+    {
+      "name": "Cherry tomatoes",
+      "name_nl": "Cherry tomaatjes",
+      "quantity": "150 gram",
+      "notes": "or like a handful",
+      "group": "vegetables"
+    },
+    {
+      "name": "Fresh spinach",
+      "name_nl": "Verse spinazie",
+      "quantity": "200 gram",
+      "notes": "was 100 gram in the recipe",
+      "group": "vegetables"
+    },
+    {
+      "name": "White wine",
+      "name_nl": "Witte wijn",
+      "quantity": "100 ml",
+      "notes": "or more",
+      "group": "other"
+    },
+    {
+      "name": "Butter",
+      "name_nl": "Boter",
+      "quantity": "30 gram",
+      "notes": "",
+      "group": "other"
+    },
+    {
+      "name": "Parmesan",
+      "name_nl": "Parmezaanse kaas",
+      "quantity": "30 gram",
+      "notes": "",
+      "group": "other"
+    },
+    {
+      "name": "Garlic",
+      "name_nl": "Knoflook",
+      "quantity": "3 cloves",
+      "notes": "thinly sliced?",
+      "group": "vegetables"
+    },
+    {
+      "name": "Salt",
+      "name_nl": "Zout",
+      "quantity": "1 tsp",
+      "notes": "",
+      "group": "other"
+    },
+    {
+      "name": "Pepper",
+      "name_nl": "Peper",
+      "quantity": "0.5 tsp",
+      "notes": "",
+      "group": "other"
+    }
+  ],
+  "notes": "Executive Producers: Claude, Carmen, me"
+}
